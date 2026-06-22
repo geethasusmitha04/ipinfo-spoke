@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_wdf_external_connection_mapping">
+    <sys_wdf_external_connection_mapping action="INSERT_OR_UPDATE">
+        <asset_id>7fc82983476d0310c0ca3b12d16d43bb</asset_id>
+        <connection_name>IPInfo Alias</connection_name>
+        <connection_type>outbound</connection_type>
+        <connector_type>7bf7f2123decf210f87762d639ed247b</connector_type>
+        <external_system/>
+        <sys_class_name>sys_wdf_external_connection_mapping</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-22 18:06:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>60f82d83476d0310c0ca3b12d16d43f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>IPInfo Alias</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="IPInfo Spoke" source="x_2095975_ipinfo_0">ac9d894b47690310c0ca3b12d16d4362</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPInfo Spoke">ac9d894b47690310c0ca3b12d16d4362</sys_scope>
+        <sys_update_name>sys_wdf_external_connection_mapping_60f82d83476d0310c0ca3b12d16d43f5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-22 18:06:46</sys_updated_on>
+        <table_name>sys_alias</table_name>
+    </sys_wdf_external_connection_mapping>
+</record_update>
